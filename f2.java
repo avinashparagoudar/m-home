@@ -1,1 +1,1 @@
-f2.java is about to merging
+f2.java is in merging
